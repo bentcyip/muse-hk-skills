@@ -30,3 +30,7 @@
 1. 下載成個 `muse-auto-reels` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，畀原片佢。
+
+## 試用一句
+
+裝完講「用自動剪片 Skill」，再 upload 一段原片。

@@ -99,6 +99,10 @@ include_in_prompt: true
 ## 起 Space 先起 Demo（所有 Skill 通用）
 
 整專用 Space 一開波就要起埋 Demo：第一次開啟自動載入完整示範內容（示範資料標明「示範」），版面、圖片、功能齊全，用戶一開就睇到效果，唔准吉、唔准淨係空狀態加一句提示。用戶之後同 Muse 講自己嘅內容，逐步改走示範資料，改到邊度換邊度，未改嘅示範保留。頁面要有「清走示範，換我自己嘅」掣。
+
+## 整 Space 規格（必須跟足，唔好自由發揮）
+
+fullstack 保存資料，展示板：地圖釘總覽加景點卡（圖片、Google Maps、原帖連結），有介紹證實排前，未證實排後標明；示範景點一開就有。手機優先，頁頂有可複製例句。
 ```
 
 ## FILE: README.md
@@ -123,6 +127,10 @@ include_in_prompt: true
 1. 下載成個 `muse-viral-map` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，講低你想做咩地圖。
+
+## 試用一句
+
+裝完講「用爆款地圖 Skill，幫我搵香港親子景點」。
 ```
 
 ## FILE: references/prompts.md

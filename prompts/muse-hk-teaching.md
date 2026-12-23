@@ -269,6 +269,10 @@ include_in_prompt: true
 ## 起 Space 先起 Demo（所有 Skill 通用）
 
 整專用 Space 一開波就要起埋 Demo：第一次開啟自動載入完整示範內容（示範資料標明「示範」），版面、圖片、功能齊全，用戶一開就睇到效果，唔准吉、唔准淨係空狀態加一句提示。用戶之後同 Muse 講自己嘅內容，逐步改走示範資料，改到邊度換邊度，未改嘅示範保留。頁面要有「清走示範，換我自己嘅」掣。
+
+## 整 Space 規格（必須跟足，唔好自由發揮）
+
+fullstack 保存資料，展示板分頁：每日簡報、收件匣分類、待辦同提醒；示範資料一開就有，actions 更新分類同待辦。手機優先，頁頂有可複製例句。
 ```
 
 ## FILE: README.md
@@ -299,6 +303,10 @@ include_in_prompt: true
 - skill.yaml：skill 名稱係 muse_hk_teaching。
 - SKILL.md：做法，分組寫好，可以直接跟住做。
 - references/prompts.md：每組一個可抄 Prompt，另有批核句、學校通告、快照、會前簡報、私訊漏檢、超載儀表盤同指令庫等追加 Prompt。
+
+## 試用一句
+
+裝完講「用香港教學 Skill，幫我整理今日收件匣」。
 ```
 
 ## FILE: references/prompts.md

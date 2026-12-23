@@ -23,3 +23,7 @@
 - skill.yaml：skill 名稱係 muse_hk_teaching。
 - SKILL.md：做法，分組寫好，可以直接跟住做。
 - references/prompts.md：每組一個可抄 Prompt，另有批核句、學校通告、快照、會前簡報、私訊漏檢、超載儀表盤同指令庫等追加 Prompt。
+
+## 試用一句
+
+裝完講「用香港教學 Skill，幫我整理今日收件匣」。

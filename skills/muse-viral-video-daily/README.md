@@ -19,3 +19,7 @@
 1. 下載成個 `muse-viral-video-daily` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，開始每日搜尋。
+
+## 試用一句
+
+裝完講「用每日爆款視頻 Skill，幫我搵今日爆款片」。

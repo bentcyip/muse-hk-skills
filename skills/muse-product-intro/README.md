@@ -23,3 +23,7 @@
 1. 下載成個 `muse-product-intro` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，畀產品相佢。
+
+## 試用一句
+
+裝完講「用產品相 Skill」，再 upload 一張產品相。

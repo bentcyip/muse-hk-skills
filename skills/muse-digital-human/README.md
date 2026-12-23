@@ -24,3 +24,7 @@ Muse 唔可以直接輸出 Live2D 模型檔，綁骨要喺 Live2D 軟件做。�
 1. 下載成個 `muse-digital-human` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，講低你想做咩數字人。
+
+## 試用一句
+
+裝完講「用數字人 Skill，幫我整一個數字人」。

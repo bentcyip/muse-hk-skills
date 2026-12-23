@@ -22,3 +22,7 @@
 1. 下載成個 `muse-outfit-tryon` 資料夾。
 2. 放入你嘅 Muse Skill 資料夾。
 3. 喺 Muse 入面叫佢用呢個 Skill，畀人像相加衫嘅 model 相佢。
+
+## 試用一句
+
+裝完講「用換衫試穿 Skill」，再 upload 你自己相＋model 衫相。
