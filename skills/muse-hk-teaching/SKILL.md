@@ -249,3 +249,6 @@
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up as a custom connector.
+## 起 Space 先起 Demo（所有 Skill 通用）
+
+整專用 Space 一開波就要起埋 Demo：第一次開啟自動載入完整示範內容（示範資料標明「示範」），版面、圖片、功能齊全，用戶一開就睇到效果，唔准吉、唔准淨係空狀態加一句提示。用戶之後同 Muse 講自己嘅內容，逐步改走示範資料，改到邊度換邊度，未改嘅示範保留。頁面要有「清走示範，換我自己嘅」掣。
