@@ -1,0 +1,5 @@
+name: "muse_time_manager"
+title: "Time Manager"
+description: "同 Muse 講行程同提醒，Space 可視化展示今日時間軸、本週總覽同溫馨倒數提醒。"
+category: "Work and knowledge"
+include_in_prompt: true

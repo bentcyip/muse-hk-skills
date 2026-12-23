@@ -1,0 +1,5 @@
+name: "muse_chef_helper"
+title: "廚神小工具"
+description: "屋企有咩餸講畀 Muse，建議煮咩、仲要買咩，逐步食譜連製作圖，煮過好食自動儲存，仲有爆款食譜睇。"
+category: "Work and knowledge"
+include_in_prompt: true

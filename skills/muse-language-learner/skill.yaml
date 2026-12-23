@@ -1,0 +1,5 @@
+name: "muse_language_learner"
+title: "Language Learner"
+description: "同 Muse 互動練語言，自動記錄生字、練習同進度，Space 展示等級、連續日數同溫習清單。"
+category: "Work and knowledge"
+include_in_prompt: true

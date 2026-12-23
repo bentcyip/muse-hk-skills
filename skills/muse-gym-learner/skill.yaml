@@ -1,0 +1,5 @@
+name: "muse_gym_learner"
+title: "Gym Learner"
+description: "同 Muse 講訓練紀錄，自動跟進個人最佳同訓練量，Space 展示健身進度同增長。"
+category: "Work and knowledge"
+include_in_prompt: true
