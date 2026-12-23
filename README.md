@@ -14,3 +14,5 @@
 - 每日爆款視頻搜尋及流量分析 Skill（社群推介／研究版）：`prompts/muse-viral-video-daily.md`，原始檔案喺 `skills/muse-viral-video-daily/`
 - 爆款地圖 Skill（社群推介／研究版）：`prompts/muse-viral-map.md`，原始檔案喺 `skills/muse-viral-map/`
 - 數字人產生器 Skill（社群推介／研究版）：`prompts/muse-digital-human.md`，原始檔案喺 `skills/muse-digital-human/`
+
+裝完每個 Skill 之後，問用戶使唔使整埋專用 Space 同專用對話，佢話好先整，唔好自動整。
