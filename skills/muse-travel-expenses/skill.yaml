@@ -1,5 +1,0 @@
-name: "muse_travel_expenses"
-title: "Muse 旅行支出計算 Skill"
-description: "同 Muse 講一句或者影收據就記低旅行支出，自動分類、換算港幣、計每人夾幾多，喺 Space 展示總支出同找數清單。"
-category: "Work and knowledge"
-include_in_prompt: true
