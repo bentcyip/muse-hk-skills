@@ -1,6 +1,6 @@
 請幫我安裝「Muse 香港教學實用 Skill」（⭐星星版）。
 
-安裝指示：喺你部 Muse 嘅 ~/workspace/custom-skills/muse-hk-teaching/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按 SKILL.md 嘅指示做事。
+安裝指示：喺你部 Muse 嘅 ~/workspace/custom-skills/muse-hk-teaching/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按入面嘅指示做事。
 
 ## FILE: skill.yaml
 
@@ -294,14 +294,14 @@ include_in_prompt: true
 
 ⭐ 星星版（實質測試過覺得好用）
 
-呢個資料夾係一個完整嘅 Muse Skill，畀學員用 Muse 做香港生活、工作、行程、編更、整理檔案同跟進客戶等實用任務。入面有 skill.yaml、SKILL.md 同 references/prompts.md。
+呢個資料夾係一個完整嘅 Muse Skill，畀學員用 Muse 做香港生活、工作、行程、編更、整理檔案同跟進客戶等實用任務。入面有完整做法同可抄提示詞。
 
 內容分 11 組：開局設定與安全、每日收件匣與簡報、香港食玩買、行程規劃、編更、整理 Excel、整理 Google Drive、跟進客戶、記帳與支出、Spaces 起法、踩坑與安全檢查。今版摺入超載儀表盤（四級判定、異常警戒、一鍵交接）同指令庫（分類卡片、填空預覽、一鍵複製）去 Spaces 起法組，批核檢查句（訂、買、報名前停低等 yes）入開局、香港食玩買、行程同踩坑組，學校通告入日曆入每日簡報組，整理前先快照入整理 Google Drive 組，會前簡報同私訊漏檢入跟進客戶組。
 
 ## 安裝方法
 
 1. 下載 muse-hk-teaching 資料夾。
-2. 將 muse-hk-teaching 資料夾放入 Muse 的 custom-skills 目錄，或者用下載空間安裝句。
+2. 用下載空間安裝句，貼畀你部 Muse 自動裝好。
 3. 開 Muse，確認 skill 已經載入，就可以用。
 
 ## 更新方法
@@ -312,9 +312,8 @@ include_in_prompt: true
 
 ## 檔案
 
-- skill.yaml：skill 名稱係 muse_hk_teaching。
-- SKILL.md：做法，分組寫好，可以直接跟住做。
-- references/prompts.md：每組一個可抄 Prompt，另有批核句、學校通告、快照、會前簡報、私訊漏檢、超載儀表盤同指令庫等追加 Prompt。
+- 做法：分組寫好，可以直接跟住做。
+- 提示詞：每組一個可抄 Prompt，另有批核句、學校通告、快照、會前簡報、私訊漏檢、超載儀表盤同指令庫等追加 Prompt。
 
 ## 試用一句
 
