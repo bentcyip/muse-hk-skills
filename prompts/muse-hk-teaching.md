@@ -1,6 +1,6 @@
 請幫我安裝「Muse 香港教學實用 Skill」（⭐星星版）。
 
-安裝指示：喺你 VM 嘅 ~/workspace/custom-skills/muse-hk-teaching/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按 SKILL.md 嘅指示做事。
+安裝指示：喺你部 Muse 嘅 ~/workspace/custom-skills/muse-hk-teaching/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按 SKILL.md 嘅指示做事。
 
 ## FILE: skill.yaml
 
@@ -263,16 +263,13 @@ include_in_prompt: true
 
 - Threads for posts, replies and short updates.
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up as a custom connector.
-## 起 Space 先起 Demo（所有 Skill 通用）
+## 起 Space 先起 Demo
 
 整專用 Space 一開波就要起埋 Demo：第一次開啟自動載入完整示範內容（示範資料標明「示範」），版面、圖片、功能齊全，用戶一開就睇到效果，唔准吉、唔准淨係空狀態加一句提示。用戶之後同 Muse 講自己嘅內容，逐步改走示範資料，改到邊度換邊度，未改嘅示範保留。頁面要有「清走示範，換我自己嘅」掣。
 
 ## 整 Space 規格（必須跟足，唔好自由發揮）
 
-fullstack 保存資料，展示板分頁：每日簡報、收件匣分類、待辦同提醒；示範資料一開就有，actions 更新分類同待辦。手機優先，頁頂有可複製例句。
+有保存資料功能，展示板分頁：每日簡報、收件匣分類、待辦同提醒；示範資料一開就有，更新功能更新分類同待辦。手機優先，頁頂有可複製例句。
 ## 驗收題（裝完跑一次）
 
 輸入「整理今日收件匣」→ 預期：唯讀分類三類，唔自動寄出，唔肯定標 [CHECK]。
@@ -281,13 +278,13 @@ fullstack 保存資料，展示板分頁：每日簡報、收件匣分類、待�
 ## 資料誠實
 
 - 數字、價錢、進度、榜單標明來源同日期時間，示範資料寫明「示範」，舊資料唔好扮最新；顯示停咗唔等於數據停咗，要講清楚。
-- 缺資料寫 UNKNOWN 或者問用戶，唔好估、唔好作；空結果唔當通過。
+- 缺資料寫「未知」或者問用戶，唔好估、唔好作；空結果唔當通過。
 - 第三方內容（帖文、食譜、商品、圖片）標明來源平台同原連結，只用摘要，唔成段搬運。
 
 ## 版本
 
 - 版本：2026-12-23。裝完回報版本畀用戶核對。
-- 新版有問題：叫 Muse 退返上一版（GitHub repo 歷史版本 prompts 原文重裝），退之前先講明差異，唔好直接覆蓋用戶改過嘅嘢。
+- 新版有問題：叫 Muse 退返上一版（用返上一版安裝原文重裝），退之前先講明差異，唔好直接覆蓋用戶改過嘅嘢。
 ```
 
 ## FILE: README.md
@@ -304,7 +301,7 @@ fullstack 保存資料，展示板分頁：每日簡報、收件匣分類、待�
 ## 安裝方法
 
 1. 下載 muse-hk-teaching 資料夾。
-2. 將 muse-hk-teaching 資料夾放入 Muse 的 custom-skills 目錄，或者經 MCP 下載連結直接取用。
+2. 將 muse-hk-teaching 資料夾放入 Muse 的 custom-skills 目錄，或者用下載空間安裝句。
 3. 開 Muse，確認 skill 已經載入，就可以用。
 
 ## 更新方法

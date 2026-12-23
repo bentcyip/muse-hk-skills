@@ -9,7 +9,7 @@
 ## 安裝方法
 
 1. 下載 muse-hk-teaching 資料夾。
-2. 將 muse-hk-teaching 資料夾放入 Muse 的 custom-skills 目錄，或者經 MCP 下載連結直接取用。
+2. 將 muse-hk-teaching 資料夾放入 Muse 的 custom-skills 目錄，或者用下載空間安裝句。
 3. 開 Muse，確認 skill 已經載入，就可以用。
 
 ## 更新方法
