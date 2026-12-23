@@ -1,4 +1,4 @@
-# Muse 旅行行程規劃 Skill
+# Travel Planner
 
 社群推介／研究版（示範 Space 已實測，Skill 未經學員實測）
 
@@ -6,7 +6,7 @@
 
 ## 試用一句
 
-裝完講「用旅行行程 Skill，幫我 plan 大阪京都 4 日，2 個人」。
+裝完講「用 Travel Planner，幫我 plan 大阪京都 4 日，2 個人」。
 
 ## 安裝三步
 

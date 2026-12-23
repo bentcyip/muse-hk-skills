@@ -1,4 +1,4 @@
-請幫我安裝「旅行行程規劃 Skill」（社群推介／研究版）。
+請幫我安裝「Travel Planner」（社群推介／研究版）。
 
 安裝指示：喺你 VM 嘅 ~/workspace/custom-skills/muse-trip-planner/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按 SKILL.md 嘅指示做事。
 
@@ -6,7 +6,7 @@
 
 ```
 name: "muse_trip_planner"
-title: "Muse 旅行行程規劃 Skill"
+title: "Muse Travel Planner"
 description: "自動搵機票、編排逐日行程，景點有圖片同地圖釘，喺 Space 逐日展示，同 Muse 講就可以改行程。"
 category: "Work and knowledge"
 include_in_prompt: true
@@ -15,7 +15,7 @@ include_in_prompt: true
 ## FILE: SKILL.md
 
 ```
-# Muse 旅行行程規劃 Skill
+# Muse Travel Planner
 
 ## 用法
 
@@ -40,7 +40,7 @@ include_in_prompt: true
 ## FILE: README.md
 
 ```
-# Muse 旅行行程規劃 Skill
+# Muse Travel Planner
 
 社群推介／研究版（示範 Space 已實測，Skill 未經學員實測）
 
@@ -48,7 +48,7 @@ include_in_prompt: true
 
 ## 試用一句
 
-裝完講「用旅行行程 Skill，幫我 plan 大阪京都 4 日，2 個人」。
+裝完講「用 Travel Planner，幫我 plan 大阪京都 4 日，2 個人」。
 
 ## 安裝三步
 
@@ -60,7 +60,7 @@ include_in_prompt: true
 ## FILE: references/prompts.md
 
 ```
-# 旅行行程提示詞
+# Travel Planner 提示詞
 
 - 幫我 plan 大阪京都 4 日，2 個人，預算每人 8000，鍾意食同景點。
 - 幫我搵香港去大阪機票，列三個最平選擇連行李，唔好訂住，等我確認。

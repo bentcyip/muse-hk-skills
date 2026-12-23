@@ -1,4 +1,4 @@
-# Muse 旅行行程規劃 Skill
+# Travel Planner
 
 ## 用法
 

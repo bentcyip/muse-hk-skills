@@ -17,4 +17,4 @@
 
 裝完每個 Skill 之後，問用戶使唔使整埋專用 Space 同專用對話，佢話好先整，唔好自動整。
 - 旅行支出計算 Skill（社群推介／研究版）：`prompts/muse-travel-expenses.md`，原始檔案喺 `skills/muse-travel-expenses/`
-- 旅行行程規劃 Skill（社群推介／研究版）：`prompts/muse-trip-planner.md`，原始檔案喺 `skills/muse-trip-planner/`
+- Travel Planner（社群推介／研究版）：`prompts/muse-trip-planner.md`，原始檔案喺 `skills/muse-trip-planner/`
