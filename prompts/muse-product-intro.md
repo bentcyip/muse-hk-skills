@@ -1,6 +1,6 @@
 請幫我安裝「產品相執靚及介紹片 Skill」（⭐星星版）。
 
-安裝指示：喺你 VM 嘅 ~/workspace/custom-skills/muse-product-intro/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就覆蓋更新。寫完逐個核對檔案存在同內容完整，回報我已安裝，之後按 SKILL.md 嘅指示做事。
+安裝指示：喺你 VM 嘅 ~/workspace/custom-skills/muse-product-intro/ 建立以下四個檔案，內容照每段 FILE 標記下面嘅原文逐字寫入，唔好改寫、唔好刪減；資料夾已存在就先講明同新版有咩差異，等我確認先好覆蓋，唔好直接覆蓋。寫完逐個核對檔案存在同內容完整，列出檔案清單回報我，並話我知點樣觸發使用呢個 Skill，之後按 SKILL.md 嘅指示做事。
 
 ## FILE: skill.yaml
 
