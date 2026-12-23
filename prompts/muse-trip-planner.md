@@ -6,8 +6,8 @@
 
 ```
 name: "muse_trip_planner"
-title: "Muse Travel Planner"
-description: "自動搵機票、編排逐日行程，景點有圖片同地圖釘，喺 Space 逐日展示，同 Muse 講就可以改行程。"
+title: "Travel Planner"
+description: "自動搵機票、編排逐日行程、記旅行支出，景點有圖片同地圖釘，喺 Space 逐日展示加支出總覽，同 Muse 講就可以改。"
 category: "Work and knowledge"
 include_in_prompt: true
 ```
@@ -15,7 +15,7 @@ include_in_prompt: true
 ## FILE: SKILL.md
 
 ```
-# Muse Travel Planner
+# Travel Planner
 
 ## 用法
 
@@ -35,16 +35,25 @@ include_in_prompt: true
 - 機票酒店價錢未查實唔好扮實價；訂之前停低等用戶 yes。
 - 行程唔好排到冇休息時間，每日留彈性。
 - 圖片用穩定連結，冇就用景點名色塊，唔好用失效圖。
+## 旅行支出（同一個 Skill 包埋）
+
+用戶同你講一句或者影收據相，你就記低支出，唔使佢填表。Space 支出頁係展示板：總支出、分類、每人應付、找數清單喺嗰度睇。
+
+1. 第一次記帳先問齊：幾多人去、邊幾個人分、匯率用幾多（唔知就用當日大概匯率並標明）。
+2. 用戶講支出（例如「晚餐 8000 yen，我畀，同阿 May 分」）或者影收據：抽項目、金額、貨幣、邊個畀、邊幾個人分；睇唔清嘅數字要問，唔好估。
+3. 自動分類：機票、住宿、飲食、交通、購物、門票、其他；換算港幣，更新 Space 展示。
+4. 用戶問「而家使咗幾多」「我仲要找邊個」就直接答數字。
+5. 金額唔肯定就問；分帳預設平均分；收據個人資料唔好讀出嚟。
 ```
 
 ## FILE: README.md
 
 ```
-# Muse Travel Planner
+# Travel Planner
 
 社群推介／研究版（示範 Space 已實測，Skill 未經學員實測）
 
-自動搵機票、編逐日行程，Space 有地圖釘、景點圖片，逐日展示，同 Muse 講就改到。
+自動搵機票、編逐日行程、記旅行支出，Space 有地圖釘、景點圖片，逐日展示加支出總覽，同 Muse 講就改到。
 
 ## 試用一句
 
@@ -68,6 +77,8 @@ include_in_prompt: true
 - 第3日唔去嵐山，換做心齋橋購物。
 - 邊日行程太密？幫我鬆一鬆。
 - 將行程整成 Space，逐日展示加地圖釘。
+- 記低晚餐 8000 yen，我畀，同阿 May 分。
+- 而家總共使咗幾多？每人夾幾多？我仲要找邊個？
 ```
 
 ## 裝完之後（可選）

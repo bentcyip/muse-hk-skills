@@ -1,5 +1,5 @@
 name: "muse_trip_planner"
 title: "Travel Planner"
-description: "自動搵機票、編排逐日行程，景點有圖片同地圖釘，喺 Space 逐日展示，同 Muse 講就可以改行程。"
+description: "自動搵機票、編排逐日行程、記旅行支出，景點有圖片同地圖釘，喺 Space 逐日展示加支出總覽，同 Muse 講就可以改。"
 category: "Work and knowledge"
 include_in_prompt: true

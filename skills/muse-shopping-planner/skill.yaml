@@ -1,0 +1,5 @@
+name: "muse_shopping_planner"
+title: "Shopping Planner"
+description: "自動格價、Show Room 展示、衫褲鞋自動配搭試穿、購物車儲存原舖連結同總數，同 Muse 講就做到，Space 係展示板。"
+category: "Work and knowledge"
+include_in_prompt: true
