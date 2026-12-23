@@ -1,0 +1,5 @@
+name: "muse_auto_reels"
+title: "Muse 自動剪片剪 Reels Skill"
+description: "普通用戶上傳原片，Muse 協助做簡單分鏡、剪接同上字幕，先出草稿預覽，等用戶微調先出正式版。"
+category: "Work and knowledge"
+include_in_prompt: true

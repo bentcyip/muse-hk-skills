@@ -1,0 +1,5 @@
+name: "muse_outfit_tryon"
+title: "Muse 換衫試穿 Skill"
+description: "用人像相加換衫 model 相，生成換衫試穿圖：pose 貼近 model，人像保持不變，背景換成影樓。"
+category: "Work and knowledge"
+include_in_prompt: true

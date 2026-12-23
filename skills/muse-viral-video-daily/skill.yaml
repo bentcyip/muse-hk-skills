@@ -1,0 +1,5 @@
+name: "muse_viral_video_daily"
+title: "Muse 每日爆款視頻搜尋及流量分析 Skill"
+description: "每日自動搜尋爆款短片，分析佢哋點解爆，記錄成可教嘅 pattern，唔係抄片，係學結構。"
+category: "Work and knowledge"
+include_in_prompt: true

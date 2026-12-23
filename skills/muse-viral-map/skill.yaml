@@ -1,0 +1,5 @@
+name: "muse_viral_map"
+title: "Muse 爆款地圖 Skill"
+description: "用 Muse 搜尋社交平台爆款景點，整理成一張互動地圖，每個點有 Google Maps 連結同原帖連結。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "muse_digital_human"
+title: "Muse 數字人產生器 Skill"
+description: "在 Muse 空間製作數字人口播影片：人設、分層圖、Live2D、自己配音、Muse 修正破綻。"
+category: "Work and knowledge"
+include_in_prompt: true
